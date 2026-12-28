@@ -36,6 +36,7 @@
     "@unhead/vue": "^2.0.19",
     "better-sqlite3": "^12.5.0",
     "eslint": "^9.39.2",
+    "mermaid": "^13.0.0",
     "nuxt": "^4.2.2",
     "typescript": "^5.9.3",
     "vue3-compare-image": "^1.2.5"
