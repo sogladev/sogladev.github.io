@@ -9,6 +9,7 @@ export default defineNuxtConfig({
     '@nuxt/test-utils',
     '@nuxt/ui',
     '@nuxt/icon',
+    'nuxt-og-image',
   ],
   devtools: { enabled: true, viteDevTools: true },
   app: {
