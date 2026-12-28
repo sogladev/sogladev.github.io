@@ -24,7 +24,7 @@ export default defineNuxtConfig({
             default: 'github-light',
             dark: 'github-dark',
           },
-          langs: ['sql', 'cpp', 'yaml', 'bash', 'shell', 'zsh', 'typescript', 'javascript', 'markdown'],
+          langs: ['sql', 'cpp', 'yaml', 'bash', 'shell', 'zsh', 'typescript', 'javascript', 'markdown', 'python'],
         },
       },
     },
