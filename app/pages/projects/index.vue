@@ -1,4 +1,6 @@
 <script setup lang="ts">
+const route = useRoute()
+
 // SEO
 useHead({
   title: 'Projects - Portfolio',
@@ -8,6 +10,13 @@ useHead({
       content: 'A collection of my open-source projects and contributions.',
     },
   ],
+})
+
+defineOgImage('Article.takumi', {
+  title: 'Projects',
+  description: 'A collection of my open-source projects and contributions.',
+  labels: ['Sogladev'],
+  url: withSiteUrl(route.path).value,
 })
 </script>
 

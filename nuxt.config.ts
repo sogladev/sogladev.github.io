@@ -9,6 +9,7 @@ export default defineNuxtConfig({
     '@nuxt/test-utils',
     '@nuxt/ui',
     '@nuxt/icon',
+    '@nuxt/fonts',
     'nuxt-og-image',
   ],
   devtools: { enabled: true, viteDevTools: true },
@@ -17,6 +18,10 @@ export default defineNuxtConfig({
     baseURL: process.env.NUXT_APP_BASE_URL || '/',
   },
   css: ['~/assets/css/main.css'],
+  site: {
+    url: process.env.NUXT_SITE_URL || 'https://sogladev.github.io',
+    name: 'Sogladev',
+  },
   content: {
     build: {
       markdown: {

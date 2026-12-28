@@ -41,6 +41,15 @@ useHead({
   title: article.value?.title,
   meta: [{ name: 'description', content: article.value?.description }],
 })
+
+defineOgImage('Article.takumi', {
+  title: article.value.title,
+  description: article.value.description,
+  image: article.value.image,
+  tags: article.value.tags,
+  labels: ['Article'],
+  url: withSiteUrl(route.path).value,
+})
 </script>
 
 <template>

@@ -1,3 +1,14 @@
+<script setup lang="ts">
+const route = useRoute()
+
+defineOgImage('Article.takumi', {
+  title: 'Sogladev',
+  description: 'Software Engineer focused on open-source systems',
+  labels: ['Sogladev'],
+  url: withSiteUrl(route.path).value,
+})
+</script>
+
 <template>
   <div>
     <!-- Hero Section -->

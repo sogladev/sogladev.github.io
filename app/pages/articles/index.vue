@@ -1,4 +1,6 @@
 <script setup lang="ts">
+const route = useRoute()
+
 useHead({
   title: 'Articles - Articles & Tutorials',
   meta: [
@@ -8,6 +10,13 @@ useHead({
           'Technical articles, guides, and tutorials on software development.',
     },
   ],
+})
+
+defineOgImage('Article.takumi', {
+  title: 'Articles',
+  description: 'Technical articles, guides, and tutorials on software development.',
+  labels: ['Sogladev'],
+  url: withSiteUrl(route.path).value,
 })
 </script>
 
